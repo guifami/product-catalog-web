@@ -1,0 +1,22 @@
+.table {
+  margin-top: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 18%);
+  overflow-x: auto;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.edit {
+  color: #b59f00;
+}
+
+.delete {
+  color: #d9485a;
+}
+
+.empty {
+  padding: 24px 16px;
+}

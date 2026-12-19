@@ -1,0 +1,11 @@
+{
+  "products": [
+    { "id": 1, "name": "MacBook Pro 2017", "price": 8900 },
+    { "id": 2, "name": "Mouse Razer Deathadder", "price": 129.9 },
+    { "id": 3, "name": "Samsung Galaxy S20 FE", "price": 1799.9 },
+    { "id": 4, "name": "Teclado Keychron K2", "price": 729.8 },
+    { "id": 5, "name": "Mousepad Glorious XXL", "price": 259.9 },
+    { "id": 6, "name": "Notebook Dell Inspiron", "price": 6399 },
+    { "id": 7, "name": "Sistema de Quiz", "price": 499.8 }
+  ]
+}

@@ -1,0 +1,21 @@
+<header>
+  <a routerLink="/"><mat-icon>inventory_2</mat-icon> Catálogo de produtos</a>
+</header>
+<nav aria-label="Principal">
+  <a
+    routerLink="/"
+    routerLinkActive="active"
+    ariaCurrentWhenActive="page"
+    [routerLinkActiveOptions]="{ exact: true }"
+  >
+    <mat-icon>home</mat-icon> Início
+  </a>
+  <a routerLink="/products" routerLinkActive="active" ariaCurrentWhenActive="page">
+    <mat-icon>storefront</mat-icon> Produtos
+  </a>
+</nav>
+<main><router-outlet /></main>
+<footer>
+  Desenvolvido com <mat-icon aria-label="carinho">favorite</mat-icon> por
+  <strong>GRS<span>TI</span></strong>
+</footer>

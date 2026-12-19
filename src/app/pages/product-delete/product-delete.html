@@ -1,0 +1,19 @@
+@if (product(); as product) {
+  <mat-card appearance="raised">
+    <mat-card-content>
+      <h1>Excluir produto</h1>
+      <mat-form-field>
+        <mat-label>Nome</mat-label>
+        <input matInput readonly [value]="product.name" />
+      </mat-form-field>
+      <mat-form-field>
+        <mat-label>Preço</mat-label>
+        <input matInput readonly [value]="product.price | currency: 'BRL'" />
+      </mat-form-field>
+    </mat-card-content>
+  </mat-card>
+  <div class="buttons">
+    <button matButton="filled" class="danger" (click)="remove()">Excluir</button>
+    <a matButton="outlined" routerLink="/products">Cancelar</a>
+  </div>
+}
